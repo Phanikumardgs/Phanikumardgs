@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+ Hi, I'm Phani Kumar 👋<br><br>### AI Engineer | Generative AI | Agentic AI | Python Full-Stack Developer<br><br>I'm a Computer Science Engineering student focused on building **production-oriented AI systems, intelligent agents, and modern full-stack applications**.<br><br>I enjoy turning real-world problems into practical software using **Generative AI, LLMs, RAG, Agentic AI, and Python**.<br><br>🚀 What I Build<br><br>- 🤖 **AI Agents** with tool calling, memory, workflows, and multi-step reasoning<br>- 🧠 **RAG Systems** for document understanding, semantic search, and knowledge retrieval<br>- 🔗 **LLM Applications** using prompting, embeddings, vector databases, and evaluation<br>- ⚡ **AI APIs & Backends** with Python and FastAPI<br>- 💻 **Full-Stack Applications** with modern frontend, backend, databases, and APIs<br>- ☁️ **Cloud-ready AI applications** designed with scalability and real-world deployment in mind<br><br> 🛠️ Core Technologies<br><br>**Languages:** Python, JavaScript, SQL  <br>**AI/ML:** Generative AI, LLMs, RAG, Prompt Engineering, Embeddings, Tokenization, Machine Learning  <br>**Agentic AI:** Tool Calling, MCP, Agent Workflows, Memory, Evaluation  <br>**Frameworks:** LangChain, FastAPI, PyTorch, TensorFlow  <br>**Vector & Data:** ChromaDB, MongoDB, SQL, Pandas, NumPy  <br>**Web:** HTML, CSS, JavaScript, React  <br>**Tools:** Git, GitHub, VS Code, Postman  <br>**Deployment:** Vercel, Streamlit, Cloud & API-based deployments<br><br>📌 Featured Projects<br><br>**NEXORA — Autonomous Personal AI Agent**  <br>An intelligent AI agent capable of understanding natural-language commands, using tools, maintaining memory, retrieving knowledge, and executing multi-step workflows.<br><br>**DocuMind AI — Document Research Assistant**  <br>A RAG-based system that allows users to upload documents and interact with their content using embeddings, vector search, retrieval, and LLM-powered answers.<br><br>**Smart Citizen Complaint System**  <br>A full-stack application for submitting, tracking, and managing citizen complaints using a modern web architecture.<br><br>🎯 Currently Exploring<br><br>Agentic AI • MCP • Advanced RAG • AI Evaluation • LLM Applications • AI System Design • Cloud AI • Python Backend Engineering<br><br>💡 Engineering Philosophy<br><br>> **Don't just build demos. Build systems that solve real problems.**<br><br>I'm continuously learning, experimenting, and building projects at the intersection of **AI, software engineering, and real-world applications**.<br><br> 🤝 Let's Connect<br><br>I'm open to **AI Engineering, Generative AI, Machine Learning, Python Full-Stack, and Software Engineering opportunities**.<br><br>📌 **GitHub:** github.com/Phanikumardgs  <br>🔗 **LinkedIn:** linkedin.com/in/phanikumardgs1718
 
-<!--
-**Phanikumardgs/Phanikumardgs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/phanikumardgs1718) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:phanikumardgs@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=flat&logo=reactivex&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=phanikumardgs&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=phanikumardgs&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=phanikumardgs&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=phanikumardgs&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
